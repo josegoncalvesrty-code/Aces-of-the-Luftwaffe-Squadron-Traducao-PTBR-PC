@@ -23,6 +23,7 @@ Testado e confirmado na versão de PC da **Amazon Games** (menu e opções em po
 
 - **GitHub (release v1.0):** https://github.com/josegoncalvesrty-code/Aces-of-the-Luftwaffe-Squadron-Traducao-PTBR-PC/releases/tag/v1.0
 - **Google Drive:** https://drive.google.com/drive/folders/1CPwOxNgRzXlIrKXRsLmEjG5XXP6ss1Il
+- **Internet Archive:** https://archive.org/details/aces-of-the-luftwaffe-squadron-traducao-ptbr-pc
 
 ## Instalação (resumo)
 
